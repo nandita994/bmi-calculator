@@ -1,0 +1,96 @@
+.App {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* App Background */
+
+.App{
+    min-height:100vh;
+    transition:.4s;
+}
+
+.App.dark{
+    background:#121212;
+}
+
+/* Card */
+
+.container{
+    transition:.4s;
+}
+
+.App.dark .container{
+    background:#1e1e1e;
+    color:white;
+}
+
+/* Heading */
+
+.App.dark h2{
+    color:#ffffff;
+}
+
+/* Labels */
+
+.App.dark label{
+    color:#f5f5f5;
+}
+
+/* Inputs */
+
+.App.dark input{
+    background:#2b2b2b;
+    color:white;
+    border:2px solid #444;
+}
+
+.App.dark input::placeholder{
+    color:#bdbdbd;
+}
+
+.App.dark input:focus{
+    border-color:#8b5cf6;
+}
+
+/* Result */
+
+.App.dark .center{
+    background:#2b2b2b;
+}
+
+.App.dark .center h3,
+.App.dark .center p{
+    color:white;
+}
+
+/* Theme Button */
+
+.theme-toggle{
+    display:flex;
+    justify-content:flex-end;
+    margin-bottom:5px;
+}
+
+.theme-btn{
+    width:35px;
+    height:35px;
+    border:none;
+    border-radius:50%;
+    cursor:pointer;
+    font-size:20px;
+    background:#6D28D9;
+    color:white;
+    transition:.3s;
+}
+
+.theme-btn:hover{
+    transform:rotate(180deg);
+}
+
+.App.dark .theme-btn{
+    background:#FFD54F;
+    color:#222;
+}
